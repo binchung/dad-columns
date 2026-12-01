@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>爸爸的專欄</title>
+    <description>國外報紙專欄精選，翻成中文，用聲音唸給你聽。</description>
+    <link>https://binchung.github.io/dad-columns/</link>
+    <language>zh-tw</language>
+    <itunes:author>秉淳</itunes:author>
+    <itunes:image href="https://binchung.github.io/dad-columns/artwork.jpg" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+
+  </channel>
+</rss>
