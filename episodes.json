@@ -1,1 +1,38 @@
-[{"date":"2026-12-04","description":"歐洲對外關係委員會 Janka Oertel：中國透過招標與技術標準，把歐洲設備逐出關鍵基礎設施；歐洲該如何回應。","duration":460,"file":"episodes/2026-12-04-oertel-2026-10-15.mp3","guid":"dad-columns-2026-12-04-oertel-2026-10-15","pubDate":"Fri, 04 Dec 2026 14:42:39 +0800","title":"「安全可控」：北京如何把歐洲寫出自己的系統"},{"date":"2026-12-04","description":"Ben Jones：氣溫還沒到零度，心血管死亡風險就已經上升；冬天保暖對年長者特別重要。","duration":584,"file":"episodes/2026-12-04-jones-2026-11-21.mp3","guid":"dad-columns-2026-12-04-jones-2026-11-21","pubDate":"Fri, 04 Dec 2026 14:42:39 +0800","title":"天氣多冷才算太冷？零度以上的健康風險"}]
+[
+  {
+    "date": "2026-12-05",
+    "title": "伎倆！陷阱！謎語！凡·艾克的肖像暗藏玄機",
+    "description": "夏洛特·希金斯談凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。",
+    "file": "episodes/2026-12-05-higgins-2026-11-19.mp3",
+    "duration": 539,
+    "guid": "dad-columns-2026-12-05-higgins-2026-11-19",
+    "pubDate": "Sat, 05 Dec 2026 07:31:30 +0800"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失",
+    "description": "強納森·弗里德蘭：期中選舉過後全球右派搖搖欲墜，但川普主義的危險永遠不會消失。",
+    "file": "episodes/2026-12-05-freedland-2026-11-06.mp3",
+    "duration": 470,
+    "guid": "dad-columns-2026-12-05-freedland-2026-11-06",
+    "pubDate": "Sat, 05 Dec 2026 07:30:30 +0800"
+  },
+  {
+    "date": "2026-12-04",
+    "description": "歐洲對外關係委員會 Janka Oertel：中國透過招標與技術標準，把歐洲設備逐出關鍵基礎設施；歐洲該如何回應。",
+    "duration": 460,
+    "file": "episodes/2026-12-04-oertel-2026-10-15.mp3",
+    "guid": "dad-columns-2026-12-04-oertel-2026-10-15",
+    "pubDate": "Fri, 04 Dec 2026 14:42:39 +0800",
+    "title": "「安全可控」：北京如何把歐洲寫出自己的系統"
+  },
+  {
+    "date": "2026-12-04",
+    "description": "Ben Jones：氣溫還沒到零度，心血管死亡風險就已經上升；冬天保暖對年長者特別重要。",
+    "duration": 584,
+    "file": "episodes/2026-12-04-jones-2026-11-21.mp3",
+    "guid": "dad-columns-2026-12-04-jones-2026-11-21",
+    "pubDate": "Fri, 04 Dec 2026 14:42:39 +0800",
+    "title": "天氣多冷才算太冷？零度以上的健康風險"
+  }
+]
