@@ -1,38 +1,56 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "一輩子租房比較好嗎？",
+    "description": "尼克·馬吉尤利談一輩子租房：房價高、利率超過百分之七，不買房真的比較虧嗎？",
+    "file": "episodes/2026-12-07-maggiulli-2026-11-24.mp3",
+    "duration": 570,
+    "guid": "dad-columns-2026-12-07-maggiulli-2026-11-24",
+    "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "奧斯汀的阿卡迪亞",
+    "description": "約翰·保羅·斯托納德談奧斯汀的阿卡迪亞：奧斯汀從不描寫房子，伊莉莎白走進彭伯里卻看見了整座莊園。",
+    "file": "episodes/2026-12-07-stonard-austens-arcadia.mp3",
+    "duration": 488,
+    "guid": "dad-columns-2026-12-07-stonard-austens-arcadia",
+    "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "魯本斯與瑪麗・德・麥地奇",
+    "description": "安·莉德談魯本斯與瑪麗・德・麥地奇：二十四幅大畫，看似王后的一生，實則是一場為奪回權力而畫的政治宣傳。",
+    "file": "episodes/2026-12-06-leader-2026-11-20.mp3",
+    "duration": 615,
+    "guid": "dad-columns-2026-12-06-leader-2026-11-20",
+    "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "把輝達 H200 晶片賣給中國，會帶來什麼後果",
+    "description": "外交關係協會三位專家談輝達H二零零晶片輸中：賣的不只是一顆晶片，而是美國十年圍堵政策的轉向。",
+    "file": "episodes/2026-12-06-cfr-h200-2025-12-09.mp3",
+    "duration": 623,
+    "guid": "dad-columns-2026-12-06-cfr-h200-2025-12-09",
+    "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
+  },
+  {
     "date": "2026-12-05",
-    "title": "伎倆！陷阱！謎語！凡·艾克的肖像暗藏玄機",
-    "description": "夏洛特·希金斯談凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。",
+    "title": "伎倆！陷阱！謎語！揚·凡·艾克的肖像暗藏玄機",
+    "description": "夏洛特·希金斯談揚·凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。",
     "file": "episodes/2026-12-05-higgins-2026-11-19.mp3",
-    "duration": 539,
+    "duration": 551,
     "guid": "dad-columns-2026-12-05-higgins-2026-11-19",
     "pubDate": "Sat, 05 Dec 2026 07:31:30 +0800"
   },
   {
     "date": "2026-12-05",
     "title": "期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失",
-    "description": "強納森·弗里德蘭：期中選舉過後全球右派搖搖欲墜，但川普主義的危險永遠不會消失。",
+    "description": "強納森·弗里德蘭談期中選舉過後，全球右派搖搖欲墜：川普主義的危險永遠不會消失。",
     "file": "episodes/2026-12-05-freedland-2026-11-06.mp3",
-    "duration": 470,
+    "duration": 476,
     "guid": "dad-columns-2026-12-05-freedland-2026-11-06",
     "pubDate": "Sat, 05 Dec 2026 07:30:30 +0800"
-  },
-  {
-    "date": "2026-12-04",
-    "description": "歐洲對外關係委員會 Janka Oertel：中國透過招標與技術標準，把歐洲設備逐出關鍵基礎設施；歐洲該如何回應。",
-    "duration": 460,
-    "file": "episodes/2026-12-04-oertel-2026-10-15.mp3",
-    "guid": "dad-columns-2026-12-04-oertel-2026-10-15",
-    "pubDate": "Fri, 04 Dec 2026 14:42:39 +0800",
-    "title": "「安全可控」：北京如何把歐洲寫出自己的系統"
-  },
-  {
-    "date": "2026-12-04",
-    "description": "Ben Jones：氣溫還沒到零度，心血管死亡風險就已經上升；冬天保暖對年長者特別重要。",
-    "duration": 584,
-    "file": "episodes/2026-12-04-jones-2026-11-21.mp3",
-    "guid": "dad-columns-2026-12-04-jones-2026-11-21",
-    "pubDate": "Fri, 04 Dec 2026 14:42:39 +0800",
-    "title": "天氣多冷才算太冷？零度以上的健康風險"
   }
 ]
