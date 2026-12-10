@@ -1,114 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>爸爸的專欄</title>
-    <description>國外報紙專欄精選，翻成中文，用聲音唸給你聽。</description>
-    <link>https://binchung.github.io/dad-columns/</link>
-    <language>zh-tw</language>
-    <itunes:author>秉淳</itunes:author>
-    <itunes:image href="https://binchung.github.io/dad-columns/artwork.jpg" />
-    <itunes:category text="Society &amp; Culture" />
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:block>Yes</itunes:block>
-    <itunes:type>episodic</itunes:type>
-    <item>
-      <title>新加坡會成為下一個愛爾蘭嗎？</title>
-      <description>布拉德·賽瑟談新加坡成為新的避稅天堂：美光賺了將近一千億美元，在美國繳的稅只有百分之零點二五。</description>
-      <pubDate>Thu, 10 Dec 2026 06:57:01 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-10-setser-2026-12-07</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-10-setser-2026-12-07.mp3" length="3541869" type="audio/mpeg" />
-      <itunes:duration>443</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>最環保的吃魚方式是什麼？別想了，根本沒有</title>
-      <description>喬治·蒙比奧談漁業：最環保的吃魚方式是什麼？別想了，根本沒有。</description>
-      <pubDate>Wed, 09 Dec 2026 07:56:59 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-09-monbiot-2026-11-25</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-09-monbiot-2026-11-25.mp3" length="3265965" type="audio/mpeg" />
-      <itunes:duration>408</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>台灣的地方選舉，對北京是個壞消息</title>
-      <description>菲利普·謝特勒-瓊斯談台灣地方選舉：選完了，北京喊的統一為什麼聽起來越來越像空話。</description>
-      <pubDate>Wed, 09 Dec 2026 06:27:05 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-09-shetler-jones-2026-12-01</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-09-shetler-jones-2026-12-01.mp3" length="3311661" type="audio/mpeg" />
-      <itunes:duration>414</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>中國藏起來的外匯資產</title>
-      <description>布拉德·賽瑟談中國藏起來的外匯資產：結匯買了一兆美元，央行帳上卻只多五百億，錢去哪了。</description>
-      <pubDate>Tue, 08 Dec 2026 07:04:29 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-08-setser-2026-11-11</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-08-setser-2026-11-11.mp3" length="4159149" type="audio/mpeg" />
-      <itunes:duration>520</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>戴紅頭巾的男子到底是誰？</title>
-      <description>蘿拉・卡明談戴紅頭巾的男子：六百年前的自畫像，畫的到底是誰？</description>
-      <pubDate>Tue, 08 Dec 2026 07:04:29 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-08-cumming-2026-11-15</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-08-cumming-2026-11-15.mp3" length="5253741" type="audio/mpeg" />
-      <itunes:duration>657</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>一輩子租房比較好嗎？</title>
-      <description>尼克·馬吉尤利談一輩子租房：房價高、利率超過百分之七，不買房真的比較虧嗎？</description>
-      <pubDate>Mon, 07 Dec 2026 07:08:30 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-07-maggiulli-2026-11-24</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-07-maggiulli-2026-11-24.mp3" length="4556781" type="audio/mpeg" />
-      <itunes:duration>570</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>奧斯汀的阿卡迪亞</title>
-      <description>約翰·保羅·斯托納德談奧斯汀的阿卡迪亞：奧斯汀從不描寫房子，伊莉莎白走進彭伯里卻看見了整座莊園。</description>
-      <pubDate>Mon, 07 Dec 2026 07:08:30 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-07-stonard-austens-arcadia</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-07-stonard-austens-arcadia.mp3" length="3901101" type="audio/mpeg" />
-      <itunes:duration>488</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>魯本斯與瑪麗・德・麥地奇</title>
-      <description>安·莉德談魯本斯與瑪麗・德・麥地奇：二十四幅大畫，看似王后的一生，實則是一場為奪回權力而畫的政治宣傳。</description>
-      <pubDate>Sun, 06 Dec 2026 06:31:41 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-06-leader-2026-11-20</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-06-leader-2026-11-20.mp3" length="4921389" type="audio/mpeg" />
-      <itunes:duration>615</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>把輝達 H200 晶片賣給中國，會帶來什麼後果</title>
-      <description>外交關係協會三位專家談輝達H二零零晶片輸中：賣的不只是一顆晶片，而是美國十年圍堵政策的轉向。</description>
-      <pubDate>Sun, 06 Dec 2026 06:31:41 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-06-cfr-h200-2025-12-09</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-06-cfr-h200-2025-12-09.mp3" length="4982061" type="audio/mpeg" />
-      <itunes:duration>623</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>伎倆！陷阱！謎語！揚·凡·艾克的肖像暗藏玄機</title>
-      <description>夏洛特·希金斯談揚·凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。</description>
-      <pubDate>Sat, 05 Dec 2026 07:31:30 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-05-higgins-2026-11-19</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-05-higgins-2026-11-19.mp3" length="4410285" type="audio/mpeg" />
-      <itunes:duration>551</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失</title>
-      <description>強納森·弗里德蘭談期中選舉過後，全球右派搖搖欲墜：川普主義的危險永遠不會消失。</description>
-      <pubDate>Sat, 05 Dec 2026 07:30:30 +0800</pubDate>
-      <guid isPermaLink="false">dad-columns-2026-12-05-freedland-2026-11-06</guid>
-      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-05-freedland-2026-11-06.mp3" length="3809325" type="audio/mpeg" />
-      <itunes:duration>476</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-  </channel>
+<channel>
+  <title>爸爸的專欄</title>
+  <description>國外報紙專欄精選，翻成中文，用聲音唸給你聽。</description>
+  <link>https://binchung.github.io/dad-columns/</link>
+  <language>zh-tw</language>
+  <itunes:author>秉淳</itunes:author>
+  <itunes:image href="https://binchung.github.io/dad-columns/artwork.jpg" />
+  <itunes:category text="Society &amp; Culture" />
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <itunes:type>episodic</itunes:type>
+<item>
+  <title>航海家一號如何成為第一艘抵達「一光日」之外的太空船</title>
+  <description>伊森·西格爾談航海家一號：飛行四十九年之後，它成為人類第一艘抵達一光日之外的太空船。</description>
+  <pubDate>Thu, 10 Dec 2026 10:45:34 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-10-siegel-2026-11-18</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-10-siegel-2026-11-18.mp3" length="3370221" type="audio/mpeg" />
+  <itunes:duration>421</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>新加坡會成為下一個愛爾蘭嗎？</title>
+  <description>布拉德·賽瑟談新加坡成為新的避稅天堂：美光賺了將近一千億美元，在美國繳的稅只有百分之零點二五。</description>
+  <pubDate>Thu, 10 Dec 2026 06:57:01 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-10-setser-2026-12-07</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-10-setser-2026-12-07.mp3" length="3541869" type="audio/mpeg" />
+  <itunes:duration>443</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>最環保的吃魚方式是什麼？別想了，根本沒有</title>
+  <description>喬治·蒙比奧談漁業：最環保的吃魚方式是什麼？別想了，根本沒有。</description>
+  <pubDate>Wed, 09 Dec 2026 07:56:59 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-09-monbiot-2026-11-25</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-09-monbiot-2026-11-25.mp3" length="3265965" type="audio/mpeg" />
+  <itunes:duration>408</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>台灣的地方選舉，對北京是個壞消息</title>
+  <description>菲利普·謝特勒-瓊斯談台灣地方選舉：選完了，北京喊的統一為什麼聽起來越來越像空話。</description>
+  <pubDate>Wed, 09 Dec 2026 06:27:05 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-09-shetler-jones-2026-12-01</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-09-shetler-jones-2026-12-01.mp3" length="3311661" type="audio/mpeg" />
+  <itunes:duration>414</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>中國藏起來的外匯資產</title>
+  <description>布拉德·賽瑟談中國藏起來的外匯資產：結匯買了一兆美元，央行帳上卻只多五百億，錢去哪了。</description>
+  <pubDate>Tue, 08 Dec 2026 07:04:29 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-08-setser-2026-11-11</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-08-setser-2026-11-11.mp3" length="4159149" type="audio/mpeg" />
+  <itunes:duration>520</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>戴紅頭巾的男子到底是誰？</title>
+  <description>蘿拉・卡明談戴紅頭巾的男子：六百年前的自畫像，畫的到底是誰？</description>
+  <pubDate>Tue, 08 Dec 2026 07:04:29 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-08-cumming-2026-11-15</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-08-cumming-2026-11-15.mp3" length="5253741" type="audio/mpeg" />
+  <itunes:duration>657</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>一輩子租房比較好嗎？</title>
+  <description>尼克·馬吉尤利談一輩子租房：房價高、利率超過百分之七，不買房真的比較虧嗎？</description>
+  <pubDate>Mon, 07 Dec 2026 07:08:30 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-07-maggiulli-2026-11-24</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-07-maggiulli-2026-11-24.mp3" length="4556781" type="audio/mpeg" />
+  <itunes:duration>570</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>奧斯汀的阿卡迪亞</title>
+  <description>約翰·保羅·斯托納德談奧斯汀的阿卡迪亞：奧斯汀從不描寫房子，伊莉莎白走進彭伯里卻看見了整座莊園。</description>
+  <pubDate>Mon, 07 Dec 2026 07:08:30 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-07-stonard-austens-arcadia</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-07-stonard-austens-arcadia.mp3" length="3901101" type="audio/mpeg" />
+  <itunes:duration>488</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>魯本斯與瑪麗・德・麥地奇</title>
+  <description>安·莉德談魯本斯與瑪麗・德・麥地奇：二十四幅大畫，看似王后的一生，實則是一場為奪回權力而畫的政治宣傳。</description>
+  <pubDate>Sun, 06 Dec 2026 06:31:41 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-06-leader-2026-11-20</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-06-leader-2026-11-20.mp3" length="4921389" type="audio/mpeg" />
+  <itunes:duration>615</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>把輝達 H200 晶片賣給中國，會帶來什麼後果</title>
+  <description>外交關係協會三位專家談輝達H二零零晶片輸中：賣的不只是一顆晶片，而是美國十年圍堵政策的轉向。</description>
+  <pubDate>Sun, 06 Dec 2026 06:31:41 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-06-cfr-h200-2025-12-09</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-06-cfr-h200-2025-12-09.mp3" length="4982061" type="audio/mpeg" />
+  <itunes:duration>623</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>伎倆！陷阱！謎語！揚·凡·艾克的肖像暗藏玄機</title>
+  <description>夏洛特·希金斯談揚·凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。</description>
+  <pubDate>Sat, 05 Dec 2026 07:31:30 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-05-higgins-2026-11-19</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-05-higgins-2026-11-19.mp3" length="4410285" type="audio/mpeg" />
+  <itunes:duration>551</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+  <title>期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失</title>
+  <description>強納森·弗里德蘭談期中選舉過後，全球右派搖搖欲墜：川普主義的危險永遠不會消失。</description>
+  <pubDate>Sat, 05 Dec 2026 07:30:30 +0800</pubDate>
+  <guid isPermaLink="false">dad-columns-2026-12-05-freedland-2026-11-06</guid>
+  <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-05-freedland-2026-11-06.mp3" length="3809325" type="audio/mpeg" />
+  <itunes:duration>476</itunes:duration>
+  <itunes:episodeType>full</itunes:episodeType>
+</item>
+</channel>
 </rss>
