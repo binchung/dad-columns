@@ -12,6 +12,24 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>五件消失的名畫</title>
+      <description>失竊名畫與空畫框的故事，敘事型藝術史。</description>
+      <pubDate>Sun, 20 Dec 2026 06:46:59 +0800</pubDate>
+      <guid isPermaLink="false">dad-columns-2026-12-20-thecollector-2026-12-20-stolen-art</guid>
+      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-20-thecollector-2026-12-20-stolen-art.mp3" length="4517805" type="audio/mpeg" />
+      <itunes:duration>565</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>達文西的發明</title>
+      <description>五百年前畫在紙上的機器，後來一台一台被造了出來。</description>
+      <pubDate>Sun, 20 Dec 2026 06:46:59 +0800</pubDate>
+      <guid isPermaLink="false">dad-columns-2026-12-20-thecollector-2026-12-20-da-vinci-inventions</guid>
+      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-20-thecollector-2026-12-20-da-vinci-inventions.mp3" length="4628781" type="audio/mpeg" />
+      <itunes:duration>579</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>助聽器與失智風險：三項新研究怎麼說</title>
       <description>三項新研究彙整：助聽器戴得好、聽得清楚的人失智風險較低，須正確配戴與定期重新評估。</description>
       <pubDate>Sat, 19 Dec 2026 07:08:23 +0800</pubDate>
