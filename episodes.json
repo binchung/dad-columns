@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "五件消失的名畫",
+    "description": "失竊名畫與空畫框的故事，敘事型藝術史。",
+    "file": "episodes/2026-12-20-thecollector-2026-12-20-stolen-art.mp3",
+    "duration": 565,
+    "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-stolen-art",
+    "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "達文西的發明",
+    "description": "五百年前畫在紙上的機器，後來一台一台被造了出來。",
+    "file": "episodes/2026-12-20-thecollector-2026-12-20-da-vinci-inventions.mp3",
+    "duration": 579,
+    "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-da-vinci-inventions",
+    "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
+  },
+  {
     "date": "2026-12-19",
     "title": "助聽器與失智風險：三項新研究怎麼說",
     "description": "三項新研究彙整：助聽器戴得好、聽得清楚的人失智風險較低，須正確配戴與定期重新評估。",
