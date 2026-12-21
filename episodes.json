@@ -1,290 +1,308 @@
 [
-  {
-    "date": "2026-12-20",
-    "title": "五件消失的名畫",
-    "description": "失竊名畫與空畫框的故事，敘事型藝術史。",
-    "file": "episodes/2026-12-20-thecollector-2026-12-20-stolen-art.mp3",
-    "duration": 565,
-    "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-stolen-art",
-    "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
-  },
-  {
-    "date": "2026-12-20",
-    "title": "達文西的發明",
-    "description": "五百年前畫在紙上的機器，後來一台一台被造了出來。",
-    "file": "episodes/2026-12-20-thecollector-2026-12-20-da-vinci-inventions.mp3",
-    "duration": 579,
-    "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-da-vinci-inventions",
-    "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "助聽器與失智風險：三項新研究怎麼說",
-    "description": "三項新研究彙整：助聽器戴得好、聽得清楚的人失智風險較低，須正確配戴與定期重新評估。",
-    "file": "episodes/2026-12-19-parsemus-2026-12-19-hearing-aids-dementia.mp3",
-    "duration": 594,
-    "guid": "dad-columns-2026-12-19-parsemus-2026-12-19-hearing-aids-dementia",
-    "pubDate": "Sat, 19 Dec 2026 07:08:23 +0800"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "歐洲限制中國汽車進口的協議",
-    "description": "歐盟與中國談判出的油電混合車配額協議：中國油電混合車賣到歐洲，一年最多三十五萬輛。",
-    "file": "episodes/2026-12-19-setser-2026-12-19-europe-china-auto-deal.mp3",
-    "duration": 621,
-    "guid": "dad-columns-2026-12-19-setser-2026-12-19-europe-china-auto-deal",
-    "pubDate": "Sat, 19 Dec 2026 07:08:23 +0800"
-  },
-  {
-    "date": "2026-12-18",
-    "title": "莫內與吉維尼：啟發《睡蓮》的村莊",
-    "description": "莫內先種出一座花園，再用一生把水面畫成光。",
-    "file": "episodes/2026-12-18-thecollector-2026-12-18-monet-giverny.mp3",
-    "duration": 578,
-    "guid": "dad-columns-2026-12-18-thecollector-2026-12-18-monet-giverny",
-    "pubDate": "Fri, 18 Dec 2026 06:58:09 +0800"
-  },
-  {
-    "date": "2026-12-18",
-    "title": "新實驗擴大搜尋「超輕」暗物質",
-    "description": "科學家用原子鐘與懸浮磁鐵，尋找宇宙失落的質量。",
-    "file": "episodes/2026-12-18-bennett-2026-12-18-ultralight-dark-matter.mp3",
-    "duration": 615,
-    "guid": "dad-columns-2026-12-18-bennett-2026-12-18-ultralight-dark-matter",
-    "pubDate": "Fri, 18 Dec 2026 06:58:09 +0800"
-  },
-  {
-    "date": "2026-12-17",
-    "title": "北齋與廣重如何走紅",
-    "description": "一道審查禁令、一場旅行熱，和一抹新藍，改寫了日本浮世繪風景版畫。",
-    "file": "episodes/2026-12-17-thecollector-2026-12-17-hokusai-hiroshige.mp3",
-    "duration": 616,
-    "guid": "dad-columns-2026-12-17-thecollector-2026-12-17-hokusai-hiroshige",
-    "pubDate": "Thu, 17 Dec 2026 07:09:05 +0800"
-  },
-  {
-    "date": "2026-12-17",
-    "title": "五十歲後在家練肌力",
-    "description": "不用健身房，一張椅子和一個背包，就能守住起身提物的力氣與獨立生活。",
-    "file": "episodes/2026-12-17-jones-2026-12-17-strength-training-at-home.mp3",
-    "duration": 613,
-    "guid": "dad-columns-2026-12-17-jones-2026-12-17-strength-training-at-home",
-    "pubDate": "Thu, 17 Dec 2026 07:09:05 +0800"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "還沒出局：台中市長仍是國民黨挑戰賴清德的最佳人選",
-    "description": "顏明強談國民黨的兩千零二十八年之路：台中一輸，盧秀燕退回起跑線，但黨內繞一圈，還是覺得她最有機會。",
-    "file": "episodes/2026-12-16-yan-2026-12-16-lu-shiow-yen-kmt-2028.mp3",
-    "duration": 642,
-    "guid": "dad-columns-2026-12-16-yan-2026-12-16-lu-shiow-yen-kmt-2028",
-    "pubDate": "Wed, 16 Dec 2026 06:30:27 +0800"
-  },
-  {
-    "date": "2026-12-16",
-    "title": "一個反例證明：數學家發現世界沒有那麼公平",
-    "description": "艾莉卡・克拉萊希談分東西的公平：數學家花了十年想證明最公平的分法一定存在，電腦卻找出反例，證明世界沒那麼公平。",
-    "file": "episodes/2026-12-16-klarreich-2026-12-16-fair-division.mp3",
-    "duration": 601,
-    "guid": "dad-columns-2026-12-16-klarreich-2026-12-16-fair-division",
-    "pubDate": "Wed, 16 Dec 2026 06:30:27 +0800"
-  },
-  {
-    "date": "2026-12-15",
-    "title": "丁托列托如何定義威尼斯的文藝復興",
-    "description": "歐安娜・斯坦談丁托列托如何定義威尼斯的文藝復興：他是染布工的兒子，卻靠著驚人的速度、膽量和一點小手段，讓整座威尼斯都掛滿了他的畫。",
-    "file": "episodes/2026-12-15-stan-2026-12-09-tintoretto.mp3",
-    "duration": 616,
-    "guid": "dad-columns-2026-12-15-stan-2026-12-09-tintoretto",
-    "pubDate": "Tue, 15 Dec 2026 07:08:04 +0800"
-  },
-  {
-    "date": "2026-12-15",
-    "title": "電動牙刷對手動牙刷：牙齦疾病與牙齦萎縮",
-    "description": "班・瓊斯談電動牙刷和手動牙刷：電動牙刷清除牙菌斑確實更強，但它最重要的好處，可能不是預防蛀牙，而是保護牙齦，讓牙齒陪我們更久。",
-    "file": "episodes/2026-12-15-jones-2026-12-12-toothbrush.mp3",
-    "duration": 704,
-    "guid": "dad-columns-2026-12-15-jones-2026-12-12-toothbrush",
-    "pubDate": "Tue, 15 Dec 2026 07:08:04 +0800"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "英國的中國衝擊",
-    "description": "布拉德・賽瑟和麥可・魏蘭特談英國的中國衝擊：英國對中國的汽車貿易從順差變成逆差，中國汽車賣到英國的金額，一年成長了大約七成。",
-    "file": "episodes/2026-12-14-setser-2026-11-30.mp3",
-    "duration": 520,
-    "guid": "dad-columns-2026-12-14-setser-2026-11-30",
-    "pubDate": "Mon, 14 Dec 2026 06:31:13 +0800"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "「照理說牠們活不下來」：雪地昆蟲如何熬過冰凍低溫",
-    "description": "羅希妮・蘇布拉馬尼亞姆談雪蠅的防凍本事：別的昆蟲入冬就睡著，雪蠅卻在雪地上跑得飛快，牠的基因藏著向南極魚和冬眠松鼠借來的防凍配方。",
-    "file": "episodes/2026-12-14-subrahmanyam-2026-12-04-snow-flies.mp3",
-    "duration": 615,
-    "guid": "dad-columns-2026-12-14-subrahmanyam-2026-12-04-snow-flies",
-    "pubDate": "Mon, 14 Dec 2026 06:31:13 +0800"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "裝置藝術如何永遠改變了藝術世界（重播）",
-    "description": "安娜斯塔西婭・基爾帕洛夫談裝置藝術：從杜象的現成物、達利的雨天計程車到卡巴科夫的全體裝置，藝術走出畫框、佔領了整個房間。",
-    "file": "episodes/2026-12-13-kirpalov-2026-12-06.mp3",
-    "duration": 530,
-    "guid": "dad-columns-2026-12-13-kirpalov",
-    "pubDate": "Sun, 13 Dec 2026 06:27:31 +0800"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "火雞培根和『未醃製』火腿真的比較健康嗎？",
-    "description": "班・瓊斯談加工肉的健康標籤：火雞培根和「未醃製」火腿聽起來比較健康，但標籤換了，肉裡面的化學成分幾乎沒有變。",
-    "file": "episodes/2026-12-13-jones-2026-12-05.mp3",
-    "duration": 567,
-    "guid": "dad-columns-2026-12-13-jones-2026-12-05",
-    "pubDate": "Sun, 13 Dec 2026 06:27:31 +0800"
-  },
-  {
-    "date": "2026-12-12",
-    "title": "會後餘波：深圳峰會告訴歐洲的事",
-    "description": "揚卡・歐特爾談深圳峰會的餘波：三巨頭坐下來談世界秩序，歐洲卻連名字都沒出現在會後文件裡。",
-    "file": "episodes/2026-12-12-oertel-2026-12-02.mp3",
-    "duration": 480,
-    "guid": "dad-columns-2026-12-12-oertel-2026-12-02",
-    "pubDate": "Sat, 12 Dec 2026 07:04:13 +0800"
-  },
-  {
-    "date": "2026-12-12",
-    "title": "裝置藝術如何永遠改變了藝術世界",
-    "description": "安娜斯塔西婭・基爾帕洛夫談裝置藝術：從杜象的現成物、達利的雨天計程車到卡巴科夫的全體裝置，藝術走出畫框、佔領了整個房間。",
-    "file": "episodes/2026-12-12-kirpalov-2026-12-06.mp3",
-    "duration": 530,
-    "guid": "dad-columns-2026-12-12-kirpalov-2026-12-06",
-    "pubDate": "Sat, 12 Dec 2026 07:04:13 +0800"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "胡塞武裝封鎖紅海要道，美國左右為難",
-    "description": "史蒂芬・庫克談胡塞武裝掐住紅海咽喉：沙烏地求援，美國卻左右為難。",
-    "file": "episodes/2026-12-11-cook-2026-12-11-houthi-saudi.mp3",
-    "duration": 493,
-    "guid": "dad-columns-2026-12-11-cook-2026-12-11-houthi-saudi",
-    "pubDate": "Fri, 11 Dec 2026 07:28:59 +0800"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "梵谷《星夜》不為人知的白天雙胞胎",
-    "description": "史圖蒂・薇瑪談梵谷《星夜》的白天雙胞胎：最有名的那幅夜空，在畫家心裡其實是第二名。",
-    "file": "episodes/2026-12-11-verma-2026-12-11-starry-night-twin.mp3",
-    "duration": 500,
-    "guid": "dad-columns-2026-12-11-verma-2026-12-11-starry-night-twin",
-    "pubDate": "Fri, 11 Dec 2026 07:28:59 +0800"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "航海家一號如何成為第一艘抵達「一光日」之外的太空船",
-    "description": "伊森·西格爾談航海家一號：飛行四十九年之後，它成為人類第一艘抵達一光日之外的太空船。",
-    "file": "episodes/2026-12-10-siegel-2026-11-18.mp3",
-    "duration": 421,
-    "guid": "dad-columns-2026-12-10-siegel-2026-11-18",
-    "pubDate": "Thu, 10 Dec 2026 10:45:34 +0800"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "新加坡會成為下一個愛爾蘭嗎？",
-    "description": "布拉德·賽瑟談新加坡成為新的避稅天堂：美光賺了將近一千億美元，在美國繳的稅只有百分之零點二五。",
-    "file": "episodes/2026-12-10-setser-2026-12-07.mp3",
-    "duration": 443,
-    "guid": "dad-columns-2026-12-10-setser-2026-12-07",
-    "pubDate": "Thu, 10 Dec 2026 06:57:01 +0800"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "最環保的吃魚方式是什麼？別想了，根本沒有",
-    "description": "喬治·蒙比奧談漁業：最環保的吃魚方式是什麼？別想了，根本沒有。",
-    "file": "episodes/2026-12-09-monbiot-2026-11-25.mp3",
-    "duration": 408,
-    "guid": "dad-columns-2026-12-09-monbiot-2026-11-25",
-    "pubDate": "Wed, 09 Dec 2026 07:56:59 +0800"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "台灣的地方選舉，對北京是個壞消息",
-    "description": "菲利普·謝特勒-瓊斯談台灣地方選舉：選完了，北京喊的統一為什麼聽起來越來越像空話。",
-    "file": "episodes/2026-12-09-shetler-jones-2026-12-01.mp3",
-    "duration": 414,
-    "guid": "dad-columns-2026-12-09-shetler-jones-2026-12-01",
-    "pubDate": "Wed, 09 Dec 2026 06:27:05 +0800"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "中國藏起來的外匯資產",
-    "description": "布拉德·賽瑟談中國藏起來的外匯資產：結匯買了一兆美元，央行帳上卻只多五百億，錢去哪了。",
-    "file": "episodes/2026-12-08-setser-2026-11-11.mp3",
-    "duration": 520,
-    "guid": "dad-columns-2026-12-08-setser-2026-11-11",
-    "pubDate": "Tue, 08 Dec 2026 07:04:29 +0800"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "戴紅頭巾的男子到底是誰？",
-    "description": "蘿拉・卡明談戴紅頭巾的男子：六百年前的自畫像，畫的到底是誰？",
-    "file": "episodes/2026-12-08-cumming-2026-11-15.mp3",
-    "duration": 657,
-    "guid": "dad-columns-2026-12-08-cumming-2026-11-15",
-    "pubDate": "Tue, 08 Dec 2026 07:04:29 +0800"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "一輩子租房比較好嗎？",
-    "description": "尼克·馬吉尤利談一輩子租房：房價高、利率超過百分之七，不買房真的比較虧嗎？",
-    "file": "episodes/2026-12-07-maggiulli-2026-11-24.mp3",
-    "duration": 570,
-    "guid": "dad-columns-2026-12-07-maggiulli-2026-11-24",
-    "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "奧斯汀的阿卡迪亞",
-    "description": "約翰·保羅·斯托納德談奧斯汀的阿卡迪亞：奧斯汀從不描寫房子，伊莉莎白走進彭伯里卻看見了整座莊園。",
-    "file": "episodes/2026-12-07-stonard-austens-arcadia.mp3",
-    "duration": 488,
-    "guid": "dad-columns-2026-12-07-stonard-austens-arcadia",
-    "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "魯本斯與瑪麗・德・麥地奇",
-    "description": "安·莉德談魯本斯與瑪麗・德・麥地奇：二十四幅大畫，看似王后的一生，實則是一場為奪回權力而畫的政治宣傳。",
-    "file": "episodes/2026-12-06-leader-2026-11-20.mp3",
-    "duration": 615,
-    "guid": "dad-columns-2026-12-06-leader-2026-11-20",
-    "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "把輝達 H200 晶片賣給中國，會帶來什麼後果",
-    "description": "外交關係協會三位專家談輝達H二零零晶片輸中：賣的不只是一顆晶片，而是美國十年圍堵政策的轉向。",
-    "file": "episodes/2026-12-06-cfr-h200-2025-12-09.mp3",
-    "duration": 623,
-    "guid": "dad-columns-2026-12-06-cfr-h200-2025-12-09",
-    "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
-  },
-  {
-    "date": "2026-12-05",
-    "title": "伎倆！陷阱！謎語！揚·凡·艾克的肖像暗藏玄機",
-    "description": "夏洛特·希金斯談揚·凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。",
-    "file": "episodes/2026-12-05-higgins-2026-11-19.mp3",
-    "duration": 551,
-    "guid": "dad-columns-2026-12-05-higgins-2026-11-19",
-    "pubDate": "Sat, 05 Dec 2026 07:31:30 +0800"
-  },
-  {
-    "date": "2026-12-05",
-    "title": "期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失",
-    "description": "強納森·弗里德蘭談期中選舉過後，全球右派搖搖欲墜：川普主義的危險永遠不會消失。",
-    "file": "episodes/2026-12-05-freedland-2026-11-06.mp3",
-    "duration": 476,
-    "guid": "dad-columns-2026-12-05-freedland-2026-11-06",
-    "pubDate": "Sat, 05 Dec 2026 07:30:30 +0800"
-  }
+ {
+  "date": "2026-12-21",
+  "title": "西斯廷禮拜堂：米開朗基羅的傑作",
+  "description": "自認雕刻家的米開朗基羅，仰頭四年畫完西斯廷禮拜堂的天頂壁畫。",
+  "file": "episodes/2026-12-21-thecollector-2026-12-21-sistine-chapel.mp3",
+  "duration": 610,
+  "guid": "dad-columns-2026-12-21-thecollector-2026-12-21-sistine-chapel",
+  "pubDate": "Mon, 21 Dec 2026 09:31:57 +0800"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "動物如何建立方向感",
+  "description": "蝙蝠在無人島的實驗顯示，腦中的羅盤靠地標而不是星星建立方向感。",
+  "file": "episodes/2026-12-21-quanta-2026-12-21-animal-direction.mp3",
+  "duration": 615,
+  "guid": "dad-columns-2026-12-21-quanta-2026-12-21-animal-direction",
+  "pubDate": "Mon, 21 Dec 2026 09:31:57 +0800"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "五件消失的名畫",
+  "description": "失竊名畫與空畫框的故事，敘事型藝術史。",
+  "file": "episodes/2026-12-20-thecollector-2026-12-20-stolen-art.mp3",
+  "duration": 565,
+  "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-stolen-art",
+  "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "達文西的發明",
+  "description": "五百年前畫在紙上的機器，後來一台一台被造了出來。",
+  "file": "episodes/2026-12-20-thecollector-2026-12-20-da-vinci-inventions.mp3",
+  "duration": 579,
+  "guid": "dad-columns-2026-12-20-thecollector-2026-12-20-da-vinci-inventions",
+  "pubDate": "Sun, 20 Dec 2026 06:46:59 +0800"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "助聽器與失智風險：三項新研究怎麼說",
+  "description": "三項新研究彙整：助聽器戴得好、聽得清楚的人失智風險較低，須正確配戴與定期重新評估。",
+  "file": "episodes/2026-12-19-parsemus-2026-12-19-hearing-aids-dementia.mp3",
+  "duration": 594,
+  "guid": "dad-columns-2026-12-19-parsemus-2026-12-19-hearing-aids-dementia",
+  "pubDate": "Sat, 19 Dec 2026 07:08:23 +0800"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "歐洲限制中國汽車進口的協議",
+  "description": "歐盟與中國談判出的油電混合車配額協議：中國油電混合車賣到歐洲，一年最多三十五萬輛。",
+  "file": "episodes/2026-12-19-setser-2026-12-19-europe-china-auto-deal.mp3",
+  "duration": 621,
+  "guid": "dad-columns-2026-12-19-setser-2026-12-19-europe-china-auto-deal",
+  "pubDate": "Sat, 19 Dec 2026 07:08:23 +0800"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "莫內與吉維尼：啟發《睡蓮》的村莊",
+  "description": "莫內先種出一座花園，再用一生把水面畫成光。",
+  "file": "episodes/2026-12-18-thecollector-2026-12-18-monet-giverny.mp3",
+  "duration": 578,
+  "guid": "dad-columns-2026-12-18-thecollector-2026-12-18-monet-giverny",
+  "pubDate": "Fri, 18 Dec 2026 06:58:09 +0800"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "新實驗擴大搜尋「超輕」暗物質",
+  "description": "科學家用原子鐘與懸浮磁鐵，尋找宇宙失落的質量。",
+  "file": "episodes/2026-12-18-bennett-2026-12-18-ultralight-dark-matter.mp3",
+  "duration": 615,
+  "guid": "dad-columns-2026-12-18-bennett-2026-12-18-ultralight-dark-matter",
+  "pubDate": "Fri, 18 Dec 2026 06:58:09 +0800"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "北齋與廣重如何走紅",
+  "description": "一道審查禁令、一場旅行熱，和一抹新藍，改寫了日本浮世繪風景版畫。",
+  "file": "episodes/2026-12-17-thecollector-2026-12-17-hokusai-hiroshige.mp3",
+  "duration": 616,
+  "guid": "dad-columns-2026-12-17-thecollector-2026-12-17-hokusai-hiroshige",
+  "pubDate": "Thu, 17 Dec 2026 07:09:05 +0800"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "五十歲後在家練肌力",
+  "description": "不用健身房，一張椅子和一個背包，就能守住起身提物的力氣與獨立生活。",
+  "file": "episodes/2026-12-17-jones-2026-12-17-strength-training-at-home.mp3",
+  "duration": 613,
+  "guid": "dad-columns-2026-12-17-jones-2026-12-17-strength-training-at-home",
+  "pubDate": "Thu, 17 Dec 2026 07:09:05 +0800"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "還沒出局：台中市長仍是國民黨挑戰賴清德的最佳人選",
+  "description": "顏明強談國民黨的兩千零二十八年之路：台中一輸，盧秀燕退回起跑線，但黨內繞一圈，還是覺得她最有機會。",
+  "file": "episodes/2026-12-16-yan-2026-12-16-lu-shiow-yen-kmt-2028.mp3",
+  "duration": 642,
+  "guid": "dad-columns-2026-12-16-yan-2026-12-16-lu-shiow-yen-kmt-2028",
+  "pubDate": "Wed, 16 Dec 2026 06:30:27 +0800"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "一個反例證明：數學家發現世界沒有那麼公平",
+  "description": "艾莉卡・克拉萊希談分東西的公平：數學家花了十年想證明最公平的分法一定存在，電腦卻找出反例，證明世界沒那麼公平。",
+  "file": "episodes/2026-12-16-klarreich-2026-12-16-fair-division.mp3",
+  "duration": 601,
+  "guid": "dad-columns-2026-12-16-klarreich-2026-12-16-fair-division",
+  "pubDate": "Wed, 16 Dec 2026 06:30:27 +0800"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "丁托列托如何定義威尼斯的文藝復興",
+  "description": "歐安娜・斯坦談丁托列托如何定義威尼斯的文藝復興：他是染布工的兒子，卻靠著驚人的速度、膽量和一點小手段，讓整座威尼斯都掛滿了他的畫。",
+  "file": "episodes/2026-12-15-stan-2026-12-09-tintoretto.mp3",
+  "duration": 616,
+  "guid": "dad-columns-2026-12-15-stan-2026-12-09-tintoretto",
+  "pubDate": "Tue, 15 Dec 2026 07:08:04 +0800"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "電動牙刷對手動牙刷：牙齦疾病與牙齦萎縮",
+  "description": "班・瓊斯談電動牙刷和手動牙刷：電動牙刷清除牙菌斑確實更強，但它最重要的好處，可能不是預防蛀牙，而是保護牙齦，讓牙齒陪我們更久。",
+  "file": "episodes/2026-12-15-jones-2026-12-12-toothbrush.mp3",
+  "duration": 704,
+  "guid": "dad-columns-2026-12-15-jones-2026-12-12-toothbrush",
+  "pubDate": "Tue, 15 Dec 2026 07:08:04 +0800"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "英國的中國衝擊",
+  "description": "布拉德・賽瑟和麥可・魏蘭特談英國的中國衝擊：英國對中國的汽車貿易從順差變成逆差，中國汽車賣到英國的金額，一年成長了大約七成。",
+  "file": "episodes/2026-12-14-setser-2026-11-30.mp3",
+  "duration": 520,
+  "guid": "dad-columns-2026-12-14-setser-2026-11-30",
+  "pubDate": "Mon, 14 Dec 2026 06:31:13 +0800"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "「照理說牠們活不下來」：雪地昆蟲如何熬過冰凍低溫",
+  "description": "羅希妮・蘇布拉馬尼亞姆談雪蠅的防凍本事：別的昆蟲入冬就睡著，雪蠅卻在雪地上跑得飛快，牠的基因藏著向南極魚和冬眠松鼠借來的防凍配方。",
+  "file": "episodes/2026-12-14-subrahmanyam-2026-12-04-snow-flies.mp3",
+  "duration": 615,
+  "guid": "dad-columns-2026-12-14-subrahmanyam-2026-12-04-snow-flies",
+  "pubDate": "Mon, 14 Dec 2026 06:31:13 +0800"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "裝置藝術如何永遠改變了藝術世界（重播）",
+  "description": "安娜斯塔西婭・基爾帕洛夫談裝置藝術：從杜象的現成物、達利的雨天計程車到卡巴科夫的全體裝置，藝術走出畫框、佔領了整個房間。",
+  "file": "episodes/2026-12-13-kirpalov-2026-12-06.mp3",
+  "duration": 530,
+  "guid": "dad-columns-2026-12-13-kirpalov",
+  "pubDate": "Sun, 13 Dec 2026 06:27:31 +0800"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "火雞培根和『未醃製』火腿真的比較健康嗎？",
+  "description": "班・瓊斯談加工肉的健康標籤：火雞培根和「未醃製」火腿聽起來比較健康，但標籤換了，肉裡面的化學成分幾乎沒有變。",
+  "file": "episodes/2026-12-13-jones-2026-12-05.mp3",
+  "duration": 567,
+  "guid": "dad-columns-2026-12-13-jones-2026-12-05",
+  "pubDate": "Sun, 13 Dec 2026 06:27:31 +0800"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "會後餘波：深圳峰會告訴歐洲的事",
+  "description": "揚卡・歐特爾談深圳峰會的餘波：三巨頭坐下來談世界秩序，歐洲卻連名字都沒出現在會後文件裡。",
+  "file": "episodes/2026-12-12-oertel-2026-12-02.mp3",
+  "duration": 480,
+  "guid": "dad-columns-2026-12-12-oertel-2026-12-02",
+  "pubDate": "Sat, 12 Dec 2026 07:04:13 +0800"
+ },
+ {
+  "date": "2026-12-12",
+  "title": "裝置藝術如何永遠改變了藝術世界",
+  "description": "安娜斯塔西婭・基爾帕洛夫談裝置藝術：從杜象的現成物、達利的雨天計程車到卡巴科夫的全體裝置，藝術走出畫框、佔領了整個房間。",
+  "file": "episodes/2026-12-12-kirpalov-2026-12-06.mp3",
+  "duration": 530,
+  "guid": "dad-columns-2026-12-12-kirpalov-2026-12-06",
+  "pubDate": "Sat, 12 Dec 2026 07:04:13 +0800"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "胡塞武裝封鎖紅海要道，美國左右為難",
+  "description": "史蒂芬・庫克談胡塞武裝掐住紅海咽喉：沙烏地求援，美國卻左右為難。",
+  "file": "episodes/2026-12-11-cook-2026-12-11-houthi-saudi.mp3",
+  "duration": 493,
+  "guid": "dad-columns-2026-12-11-cook-2026-12-11-houthi-saudi",
+  "pubDate": "Fri, 11 Dec 2026 07:28:59 +0800"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "梵谷《星夜》不為人知的白天雙胞胎",
+  "description": "史圖蒂・薇瑪談梵谷《星夜》的白天雙胞胎：最有名的那幅夜空，在畫家心裡其實是第二名。",
+  "file": "episodes/2026-12-11-verma-2026-12-11-starry-night-twin.mp3",
+  "duration": 500,
+  "guid": "dad-columns-2026-12-11-verma-2026-12-11-starry-night-twin",
+  "pubDate": "Fri, 11 Dec 2026 07:28:59 +0800"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "航海家一號如何成為第一艘抵達「一光日」之外的太空船",
+  "description": "伊森·西格爾談航海家一號：飛行四十九年之後，它成為人類第一艘抵達一光日之外的太空船。",
+  "file": "episodes/2026-12-10-siegel-2026-11-18.mp3",
+  "duration": 421,
+  "guid": "dad-columns-2026-12-10-siegel-2026-11-18",
+  "pubDate": "Thu, 10 Dec 2026 10:45:34 +0800"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "新加坡會成為下一個愛爾蘭嗎？",
+  "description": "布拉德·賽瑟談新加坡成為新的避稅天堂：美光賺了將近一千億美元，在美國繳的稅只有百分之零點二五。",
+  "file": "episodes/2026-12-10-setser-2026-12-07.mp3",
+  "duration": 443,
+  "guid": "dad-columns-2026-12-10-setser-2026-12-07",
+  "pubDate": "Thu, 10 Dec 2026 06:57:01 +0800"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "最環保的吃魚方式是什麼？別想了，根本沒有",
+  "description": "喬治·蒙比奧談漁業：最環保的吃魚方式是什麼？別想了，根本沒有。",
+  "file": "episodes/2026-12-09-monbiot-2026-11-25.mp3",
+  "duration": 408,
+  "guid": "dad-columns-2026-12-09-monbiot-2026-11-25",
+  "pubDate": "Wed, 09 Dec 2026 07:56:59 +0800"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "台灣的地方選舉，對北京是個壞消息",
+  "description": "菲利普·謝特勒-瓊斯談台灣地方選舉：選完了，北京喊的統一為什麼聽起來越來越像空話。",
+  "file": "episodes/2026-12-09-shetler-jones-2026-12-01.mp3",
+  "duration": 414,
+  "guid": "dad-columns-2026-12-09-shetler-jones-2026-12-01",
+  "pubDate": "Wed, 09 Dec 2026 06:27:05 +0800"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "中國藏起來的外匯資產",
+  "description": "布拉德·賽瑟談中國藏起來的外匯資產：結匯買了一兆美元，央行帳上卻只多五百億，錢去哪了。",
+  "file": "episodes/2026-12-08-setser-2026-11-11.mp3",
+  "duration": 520,
+  "guid": "dad-columns-2026-12-08-setser-2026-11-11",
+  "pubDate": "Tue, 08 Dec 2026 07:04:29 +0800"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "戴紅頭巾的男子到底是誰？",
+  "description": "蘿拉・卡明談戴紅頭巾的男子：六百年前的自畫像，畫的到底是誰？",
+  "file": "episodes/2026-12-08-cumming-2026-11-15.mp3",
+  "duration": 657,
+  "guid": "dad-columns-2026-12-08-cumming-2026-11-15",
+  "pubDate": "Tue, 08 Dec 2026 07:04:29 +0800"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "一輩子租房比較好嗎？",
+  "description": "尼克·馬吉尤利談一輩子租房：房價高、利率超過百分之七，不買房真的比較虧嗎？",
+  "file": "episodes/2026-12-07-maggiulli-2026-11-24.mp3",
+  "duration": 570,
+  "guid": "dad-columns-2026-12-07-maggiulli-2026-11-24",
+  "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "奧斯汀的阿卡迪亞",
+  "description": "約翰·保羅·斯托納德談奧斯汀的阿卡迪亞：奧斯汀從不描寫房子，伊莉莎白走進彭伯里卻看見了整座莊園。",
+  "file": "episodes/2026-12-07-stonard-austens-arcadia.mp3",
+  "duration": 488,
+  "guid": "dad-columns-2026-12-07-stonard-austens-arcadia",
+  "pubDate": "Mon, 07 Dec 2026 07:08:30 +0800"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "魯本斯與瑪麗・德・麥地奇",
+  "description": "安·莉德談魯本斯與瑪麗・德・麥地奇：二十四幅大畫，看似王后的一生，實則是一場為奪回權力而畫的政治宣傳。",
+  "file": "episodes/2026-12-06-leader-2026-11-20.mp3",
+  "duration": 615,
+  "guid": "dad-columns-2026-12-06-leader-2026-11-20",
+  "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "把輝達 H200 晶片賣給中國，會帶來什麼後果",
+  "description": "外交關係協會三位專家談輝達H二零零晶片輸中：賣的不只是一顆晶片，而是美國十年圍堵政策的轉向。",
+  "file": "episodes/2026-12-06-cfr-h200-2025-12-09.mp3",
+  "duration": 623,
+  "guid": "dad-columns-2026-12-06-cfr-h200-2025-12-09",
+  "pubDate": "Sun, 06 Dec 2026 06:31:41 +0800"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "伎倆！陷阱！謎語！揚·凡·艾克的肖像暗藏玄機",
+  "description": "夏洛特·希金斯談揚·凡·艾克的肖像：看起來栩栩如生，卻暗藏伎倆、陷阱與謎語。",
+  "file": "episodes/2026-12-05-higgins-2026-11-19.mp3",
+  "duration": 551,
+  "guid": "dad-columns-2026-12-05-higgins-2026-11-19",
+  "pubDate": "Sat, 05 Dec 2026 07:31:30 +0800"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "期中選舉過後，全球右派搖搖欲墜。但川普主義的危險永遠不會消失",
+  "description": "強納森·弗里德蘭談期中選舉過後，全球右派搖搖欲墜：川普主義的危險永遠不會消失。",
+  "file": "episodes/2026-12-05-freedland-2026-11-06.mp3",
+  "duration": 476,
+  "guid": "dad-columns-2026-12-05-freedland-2026-11-06",
+  "pubDate": "Sat, 05 Dec 2026 07:30:30 +0800"
+ }
 ]

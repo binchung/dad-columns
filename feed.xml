@@ -12,6 +12,24 @@
     <itunes:block>Yes</itunes:block>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>西斯廷禮拜堂：米開朗基羅的傑作</title>
+      <description>自認雕刻家的米開朗基羅，仰頭四年畫完西斯廷禮拜堂的天頂壁畫。</description>
+      <pubDate>Mon, 21 Dec 2026 09:31:57 +0800</pubDate>
+      <guid isPermaLink="false">dad-columns-2026-12-21-thecollector-2026-12-21-sistine-chapel</guid>
+      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-21-thecollector-2026-12-21-sistine-chapel.mp3" length="4876653" type="audio/mpeg" />
+      <itunes:duration>610</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>動物如何建立方向感</title>
+      <description>蝙蝠在無人島的實驗顯示，腦中的羅盤靠地標而不是星星建立方向感。</description>
+      <pubDate>Mon, 21 Dec 2026 09:31:57 +0800</pubDate>
+      <guid isPermaLink="false">dad-columns-2026-12-21-quanta-2026-12-21-animal-direction</guid>
+      <enclosure url="https://binchung.github.io/dad-columns/episodes/2026-12-21-quanta-2026-12-21-animal-direction.mp3" length="4921581" type="audio/mpeg" />
+      <itunes:duration>615</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>五件消失的名畫</title>
       <description>失竊名畫與空畫框的故事，敘事型藝術史。</description>
       <pubDate>Sun, 20 Dec 2026 06:46:59 +0800</pubDate>
