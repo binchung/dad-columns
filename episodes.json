@@ -1,5 +1,41 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "中國創紀錄的製造業順差",
+    "description": "布萊德・塞策等談中國製造業順差，中國作為世界工廠的主導地位並未因供應鏈碎片化而下降。",
+    "file": "episodes/2027-01-02-cfr-2027-01-02-china-manufacturing-surplus.mp3",
+    "duration": 606,
+    "guid": "dad-columns-2027-01-02-cfr-2027-01-02-china-manufacturing-surplus",
+    "pubDate": "Sat, 02 Jan 2027 07:32:24 +0800"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "貝爾竊取了全世界最著名的專利嗎？",
+    "description": "《收藏家》談電話專利之爭，貝爾與液體發射器、專利競賽的一百五十年爭論。",
+    "file": "episodes/2027-01-02-thecollector-2027-01-02-bell-telephone-patent.mp3",
+    "duration": 546,
+    "guid": "dad-columns-2027-01-02-thecollector-2027-01-02-bell-telephone-patent",
+    "pubDate": "Sat, 02 Jan 2027 07:32:25 +0800"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "一月一日為什麼成為新年",
+    "description": "元旦成為新年，是幾千年曆法反覆拉鋸後慢慢定下來的日子。",
+    "file": "episodes/2027-01-01-thecollector-2027-01-01-january-1-new-year.mp3",
+    "duration": 555,
+    "guid": "dad-columns-2027-01-01-thecollector-2027-01-01-january-1-new-year",
+    "pubDate": "Fri, 01 Jan 2027 06:29:37 +0800"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "細胞如何修補自己的基因密碼",
+    "description": "細胞有一套優雅的基因修補系統，也是基因編輯能夠運作的基礎。",
+    "file": "episodes/2027-01-01-quanta-2027-01-01-dna-repair.mp3",
+    "duration": 634,
+    "guid": "dad-columns-2027-01-01-quanta-2027-01-01-dna-repair",
+    "pubDate": "Fri, 01 Jan 2027 06:29:37 +0800"
+  },
+  {
     "date": "2026-12-31",
     "title": "波提切利《春》為何是文藝復興藝術中最神秘的花園",
     "description": "波提切利《春》裡藏著一座神秘花園，花草多到學者逐株清點，還能讀出愛與婚姻的暗語。",
